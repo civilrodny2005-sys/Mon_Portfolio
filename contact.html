@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact|Mon Portfolio</title>
+</head>
+<body>
+       <header>
+        <h1>Contactez-moi</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Envoyer un message</h2>
+            <form action="#" method="post">
+                <label for="nom">Nom :</label><br>
+                <input type="text" id="nom" name="nom" required><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="sujet">Sujet :</label><br>
+                <input type="text" id="sujet" name="sujet"><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+<!-- <textarea> : Champ de saisie multi-lignes pour permettre à l'utilisateur d'écrire son 
+                 message. 
+                 rows="5" : Définit la hauteur initiale de la zone de texte à 5 lignes. -->
+
+                <p>Type de demande :</p>
+                <input type="checkbox" id="offre" name="option" value="offre">
+                <label for="offre">Offre d'emploi</label><br>
+                <input type="checkbox" id="collab" name="option" value="collab">
+                <label for="collab">Collaboration</label><br><br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Mes coordonnées</h2>
+            <p>Email : <a href="mailto:civilrodny@email.com">civilrodny@email.com</a></p>
+            <p>Téléphone : <a href="tel:+50941316188">+509 41316188</a></p>
+        </section>
+    </main>
+<!-- <a href="mailto:..."> : Lien spécial qui ouvre automatiquement le logiciel de messagerie de 
+             l'utilisateur. 
+             <a href="tel:..."> : Lien cliquable (notamment sur mobile) pour déclencher un appel 
+             téléphonique. -->
+
+    <footer>
+        <p>&copy; 2026 Rodny Samuel CIVIL</p>
+    </footer>
+</body>
+</html>
